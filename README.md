@@ -1,6 +1,6 @@
 # Skin Lesion Segmentation — ISIC 2016 + 2017
 
-A PyTorch segmentation pipeline that automatically delineates skin lesions in dermoscopy images. It uses a custom compact U-Net-style network (**1,265,825 parameters**) with a multi-scale dilated bottleneck and boundary-aware skip fusion, trained on a leakage-audited combined ISIC 2016 + 2017 dataset and evaluated on both official test sets.
+A PyTorch segmentation pipeline that automatically delineates skin lesions in dermoscopy images. It uses a compact U-Net-style network (**1,265,825 parameters**) with a multi-scale dilated bottleneck and boundary-aware skip fusion, trained on a leakage-audited combined ISIC 2016 + 2017 dataset and evaluated on both official test sets.
 
 **Headline result:** **0.852 macro-average Dice** across the official ISIC 2016 (379 images) and ISIC 2017 (600 images) test sets (Protocol A, τ = 0.50).
 
@@ -155,7 +155,7 @@ Dependencies: `torch`, `torchvision`, `numpy`, `pandas`, `pillow`, `matplotlib`,
 
 ## Status
 
-Ongoing research project — a manuscript is in preparation. This repository holds the code and evaluation artifacts for the current experiments.
+Ongoing research project — manuscript in preparation (not yet published). This repository holds the code and evaluation artifacts for the current experiments.
 
 ## Contributions
 
