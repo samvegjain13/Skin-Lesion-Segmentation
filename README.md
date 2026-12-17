@@ -157,6 +157,11 @@ Dependencies: `torch`, `torchvision`, `numpy`, `pandas`, `pillow`, `matplotlib`,
 
 Ongoing research project — a manuscript is in preparation. This repository holds the code and evaluation artifacts for the current experiments.
 
+## Contributions
+
+- **Architecture design:** proposed by the research project team.
+- **Implementation, training, and evaluation:** Samveg Jain — implemented the network architecture and training pipeline in PyTorch, extended the data preprocessing from ISIC 2016-only to ISIC 2017 (including the cross-release leakage audit and combined train/validation split), trained the models, and built the evaluation suite (validation-only threshold tuning, validation-gated TTA/post-processing, and official ISIC 2016/2017 test evaluation).
+
 ## Maintainer
 
 Samveg Jain
