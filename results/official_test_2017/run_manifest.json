@@ -1,0 +1,18 @@
+{
+    "run_utc": "2026-12-12T14:24:04.532750+00:00",
+    "dataset": "ISIC2017",
+    "display_name": "ISIC 2017 Task 1 (v2)",
+    "n_images": 600,
+    "checkpoint": "/content/drive/MyDrive/Skin-Lesion-Segmentation/checkpoints/best_lesion_seg_model.pt",
+    "checkpoint_sha256": "29d295a814f32da5fc628761f223efb057dc0fcab6224173b9838d6a7b64bf9f",
+    "checkpoint_epoch": 27,
+    "checkpoint_val_dice": 0.8648388091946991,
+    "normalization": "train_stats",
+    "use_tta": false,
+    "use_postprocessing": false,
+    "protocol_A": "probability bilinearly upsampled to original GT resolution",
+    "protocol_B": "prediction and ground truth compared at 256x256",
+    "threshold_primary": 0.5,
+    "threshold_validation_selected": 0.35,
+    "runtime_seconds": 825.3
+}

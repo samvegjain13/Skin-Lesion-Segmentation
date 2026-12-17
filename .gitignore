@@ -1,0 +1,25 @@
+# Raw / processed datasets (not redistributed)
+ISBI2016_ISIC_Part1_Test_Data/
+ISBI2016_ISIC_Part1_Test_GroundTruth/
+ISBI2016_ISIC_Part1_Training_Data/
+ISBI2016_ISIC_Part1_Training_GroundTruth/
+ISIC-2017_Test_v2_Data/
+ISIC-2017_Test_v2_Part1_GroundTruth/
+ISIC-2017_Training_Data/
+ISIC-2017_Training_Part1_GroundTruth/
+ISIC-2017_Validation_Data/
+ISIC-2017_Validation_Part1_GroundTruth/
+processed_dataset_256/
+_downloads/
+
+# Model weights
+checkpoints/
+*.pt
+*.pth
+
+# Environments / tooling
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.pytest_cache/

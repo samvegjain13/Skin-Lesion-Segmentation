@@ -1,0 +1,12 @@
+{
+    "use_tta": false,
+    "use_postprocessing": false,
+    "selected_mode": "plain",
+    "validation_mean_dice": 0.8667283233778171,
+    "delta_vs_plain": 0.002018747651678038,
+    "delta_ci": [
+        -0.0015602812745079187,
+        0.0054001411373561835
+    ],
+    "min_gain_rule": 0.005
+}
