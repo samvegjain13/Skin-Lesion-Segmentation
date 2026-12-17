@@ -153,6 +153,10 @@ Dependencies: `torch`, `torchvision`, `numpy`, `pandas`, `pillow`, `matplotlib`,
 - Some images (large ruler/frame artifacts, very small lesions) produce near-zero per-image Dice, which is why per-image dispersion and confidence intervals are reported alongside means.
 - τ = 0.50 is the prespecified primary operating point; τ\* = 0.35 is a secondary validation-selected threshold.
 
-## Author
+## Status
+
+Ongoing research project — a manuscript is in preparation. This repository holds the code and evaluation artifacts for the current experiments.
+
+## Maintainer
 
 Samveg Jain
