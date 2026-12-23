@@ -1,0 +1,14 @@
+{
+  "mean": [
+    0.7053,
+    0.5868,
+    0.5418
+  ],
+  "std": [
+    0.1495,
+    0.1566,
+    0.1713
+  ],
+  "inputs": "RGB [0,1]",
+  "source": "Rounded training-split statistics printed in executed notebook; replace with unrounded NORM_MEAN/NORM_STD from original Colab session to reproduce benchmark exactly."
+}
