@@ -177,6 +177,19 @@ def about():
             """,
             unsafe_allow_html=True,
         )
+        st.divider()
+        st.markdown("#### Research evaluation")
+        st.table(
+            {"Dataset": ["ISIC 2016", "ISIC 2017"], "Reported mean Dice": ["88.68%", "81.73%"]},
+            hide_index=True,
+        )
+        st.caption("These test-set Dice scores are reported in the research paper. They are not confidence scores for an uploaded image; exact benchmark parity with this deployment has not been established.")
+        with st.expander("Model specifications"):
+            st.write("**Trainable parameters:** 1.27 million")
+            st.write("**Model input:** 256 x 256 RGB")
+            st.write("**Checkpoint:** Epoch 27")
+            st.write("**Mask threshold:** 0.50")
+        st.link_button("Research repository", "https://github.com/samvegjain13/Skin-Lesion-Segmentation")
 
 
 segmentation_tab, about_tab = st.tabs(["Segmentation", "About the model"])
