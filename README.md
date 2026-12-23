@@ -4,6 +4,12 @@ A PyTorch segmentation pipeline that automatically delineates skin lesions in de
 
 **Headline result:** **0.852 macro-average Dice** across the official ISIC 2016 (379 images) and ISIC 2017 (600 images) test sets (Protocol A, τ = 0.50).
 
+## Live demo
+
+**[Launch EBSF-Net on Streamlit](https://skin-lesion-segmentation123.streamlit.app/)**
+
+Upload a permitted, de-identified dermoscopic image to generate a lesion mask and overlay. For research and education only; not a diagnostic tool.
+
 ---
 
 ## Results
