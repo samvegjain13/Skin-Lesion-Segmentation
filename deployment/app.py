@@ -24,8 +24,11 @@ st.markdown(
       <a class="source-link" href="https://github.com/samvegjain13/Skin-Lesion-Segmentation" target="_blank" rel="noopener noreferrer">View source &#8599;</a>
     </div>
     <div class="page-intro">
-      <h1>Skin lesion segmentation</h1>
-      <p>Generate a lesion mask from a dermoscopic image and inspect the predicted boundary.</p>
+      <div class="intro-copy">
+        <h1>Skin lesion segmentation</h1>
+        <p>Generate a lesion mask from a dermoscopic image and inspect the predicted boundary.</p>
+      </div>
+      <div class="intro-art" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
     </div>
     """,
     unsafe_allow_html=True,
@@ -54,10 +57,14 @@ def overlay_at_opacity(original, mask, opacity):
 def empty_output():
     st.markdown(
         """
-        <div class="empty-output">
-          <div class="focus-icon"><i></i></div>
-          <h3>No segmentation yet</h3>
-          <p>Upload an image and select Generate segmentation.</p>
+        <div class="empty-output output-preview">
+          <h3>Results preview</h3>
+          <p>Upload an image and generate segmentation to view your results.</p>
+          <div class="preview-grid">
+            <div class="preview-item"><div class="preview-tile preview-image" aria-hidden="true"><i></i></div><span>Original image</span></div>
+            <div class="preview-item"><div class="preview-tile preview-mask" aria-hidden="true"><i></i></div><span>Binary mask</span></div>
+            <div class="preview-item"><div class="preview-tile preview-overlay" aria-hidden="true"><i></i></div><span>Lesion overlay</span></div>
+          </div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -159,20 +166,17 @@ def workspace():
 
 def about():
     with st.container(border=True, key="about_panel"):
-        st.markdown("### About EBSF-Net")
-        st.write("A lightweight edge-biased skip fusion network designed for skin lesion segmentation in dermoscopic images.")
-        st.markdown("#### Research evaluation")
-        st.table(
-            {"Dataset": ["ISIC 2016", "ISIC 2017"], "Reported mean Dice": ["88.68%", "81.73%"]},
-            hide_index=True,
+        st.markdown(
+            """
+            <div class="about-summary">
+                <h3>What we do</h3>
+                <p>EBSF-Net is a lightweight deep learning model for skin lesion segmentation.</p>
+                <p>It identifies the predicted lesion region in dermoscopic images and generates a binary mask and visual overlay.</p>
+                <p>Designed for research and education, not clinical diagnosis.</p>
+            </div>
+            """,
+            unsafe_allow_html=True,
         )
-        st.caption("These test-set Dice scores are reported in the research paper. They are not confidence scores for an uploaded image; exact benchmark parity with this deployment has not been established.")
-        with st.expander("Model specifications"):
-            st.write("**Trainable parameters:** 1.27 million")
-            st.write("**Model input:** 256 x 256 RGB")
-            st.write("**Checkpoint:** Epoch 27")
-            st.write("**Mask threshold:** 0.50")
-        st.link_button("Research repository", "https://github.com/samvegjain13/Skin-Lesion-Segmentation")
 
 
 segmentation_tab, about_tab = st.tabs(["Segmentation", "About the model"])
