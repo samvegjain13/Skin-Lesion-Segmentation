@@ -106,7 +106,7 @@ Raw datasets and the trained checkpoint are **not** included in this repository 
 
 ```
 .
-├── skin_lesion_segmentation.ipynb   # Full pipeline: EDA, preprocessing, model, training, evaluation
+├── skin_lesion_segmentation_final.ipynb   # Full pipeline: EDA, preprocessing, model, training, evaluation
 ├── results/
 │   ├── training_history.csv
 │   ├── learning_curves.png
@@ -137,13 +137,13 @@ The notebook is organised into 13 sections:
 12. Official ISIC 2016 / 2017 test evaluation (Protocols A and B, bootstrap CIs)
 13. Reporting guide and artifact checklist
 
-Notebook outputs are cleared so the repository stays light; all final artifacts live in `results/`.
+The final notebook includes saved cell outputs. Exported evaluation artifacts live in `results/`.
 
 ---
 
 ## Reproducing
 
-1. Open `skin_lesion_segmentation.ipynb` in Jupyter or Google Colab.
+1. Open [`skin_lesion_segmentation_final.ipynb`](skin_lesion_segmentation_final.ipynb) in Jupyter or Google Colab.
 2. Download the ISIC 2016 and ISIC 2017 releases from the [ISIC Archive](https://challenge.isic-archive.com/data/) and place them in the project root using the directory names checked in Section 1 (e.g. `ISBI2016_ISIC_Part1_Training_Data/`, `ISIC-2017_Training_Data/`, …). The notebook resolves the project root portably (Colab Drive, local checkout, or `SKIN_PROJECT_ROOT`).
 3. Run the cells in order. Preprocessing in Section 3 builds the 256×256 `processed_dataset_256/` cache and the combined split manifest.
 4. Training is executed from the control cell in Section 8.7 (`RUN_TRAINING = True`) and takes roughly 30 epochs on a GPU; checkpoints are written to `checkpoints/`.
